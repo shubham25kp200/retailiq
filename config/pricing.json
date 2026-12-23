@@ -1,0 +1,60 @@
+[
+  {
+    "id": "free",
+    "name": "Starter",
+    "audience": "For single-counter kirana & local retail shops",
+    "monthlyPriceInr": 0,
+    "billingNote": "Free forever · No payment card required",
+    "limits": {
+      "products": "Up to 50 SKUs",
+      "posTerminals": "Manual entry + CSV/Excel import",
+      "forecastHorizon": "Next 7 & 30 days",
+      "exports": "CSV exports"
+    },
+    "features": [
+      "Full Demo Workspace & Indian ₹ formatting",
+      "Daily, weekly, and monthly revenue & profit tracking",
+      "Basic AI next-month demand predictions",
+      "Low-stock alerts & inventory ledger"
+    ]
+  },
+  {
+    "id": "pro",
+    "name": "Growth",
+    "audience": "For growing supermarkets & multi-category stores",
+    "monthlyPriceInr": 1499,
+    "billingNote": "Per store / month · Billing gateway configurable",
+    "highlighted": true,
+    "limits": {
+      "products": "Up to 1,500 SKUs",
+      "posTerminals": "1 Live Billing Computer Connector + Webhooks",
+      "forecastHorizon": "7, 30 & 90 days + AI Purchase Planner",
+      "exports": "PDF, Excel & CSV reports"
+    },
+    "features": [
+      "Prophet, XGBoost & Random Forest model comparison",
+      "AI Bulk Purchase Planner with budget & safety stock",
+      "Live POS sales stream & Windows connector",
+      "AI Business Insights for PDF, Excel & CSV reports"
+    ]
+  },
+  {
+    "id": "business",
+    "name": "Enterprise",
+    "audience": "For multi-branch retail chains & wholesalers",
+    "monthlyPriceInr": 3999,
+    "billingNote": "Up to 5 branches · Custom invoicing",
+    "limits": {
+      "products": "Unlimited SKUs",
+      "posTerminals": "Unlimited POS connectors & REST webhooks",
+      "forecastHorizon": "Full 90-day & multi-branch demand planning",
+      "exports": "Automated PDF, Excel & CSV packs"
+    },
+    "features": [
+      "Multi-location revenue & category profit analytics",
+      "Role-based team access & API token rotation",
+      "Priority AI demand tuning & stockout adjustment",
+      "Dedicated onboarding for local MySQL/PostgreSQL POS"
+    ]
+  }
+]

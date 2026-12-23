@@ -1,0 +1,1234 @@
+# MASTER PROJECT PROMPT: RETAILIQ – AI RETAIL SALES ANALYTICS & FORECASTING PLATFORM
+
+Act as a senior full-stack developer, AI/ML engineer, UI/UX designer, Python developer, and database architect.
+
+Upgrade my existing application called **RetailIQ – AI Retail Sales Analytics & Forecasting Platform** into a complete, professional, production-style retail analytics SaaS platform.
+
+The application must be fully functional, not just a frontend design or static dashboard.
+
+All buttons, forms, charts, filters, database operations, sales calculations, AI predictions, POS connections, and reports must work.
+
+# CRITICAL INSTRUCTION: PRESERVE EXISTING FUNCTIONALITY
+
+This is an upgrade to my existing RetailIQ project, not a completely new project.
+
+IMPORTANT:
+- Preserve all existing working features.
+- Preserve existing database tables and relationships.
+- Preserve existing backend APIs.
+- Preserve existing authentication and user accounts.
+- Preserve existing AI forecasting functionality.
+- Preserve existing sales analyzer and PDF/Excel/CSV processing.
+- Preserve existing working dashboard components.
+- Do not delete or unnecessarily replace existing code.
+- Do not break existing integrations.
+- Do not create duplicate database tables or APIs unnecessarily.
+
+First inspect the existing project structure, database, APIs, and components. Reuse existing implementations wherever possible.
+
+Make changes through safe database migrations and backward-compatible API updates.
+
+---
+
+# 1. MAIN OBJECTIVE
+
+Develop a smart retail business management and sales analytics platform that allows shop owners and retail businesses to:
+
+- Upload historical sales data through CSV, Excel, and PDF files.
+- Enter new sales manually.
+- Connect their existing POS billing software.
+- Connect their shop's billing computer directly to RetailIQ.
+- Receive and display live sales transactions.
+- Automatically calculate revenue, profit, loss, and expenses.
+- Monitor individual product sales.
+- Analyze product categories and business performance.
+- Analyze historical sales reports using AI/ML.
+- Predict future sales using machine learning.
+- Monitor inventory and product demand.
+- Generate downloadable business reports.
+- Receive useful AI-powered business recommendations.
+
+The application should be suitable for small retail shops as well as larger retail businesses.
+
+# 2. TECHNOLOGY STACK
+
+Preserve the existing compatible technologies and use the following architecture.
+
+**Frontend:**
+- React.js
+- Vite
+- TypeScript
+- Tailwind CSS
+- Recharts
+- Lucide React
+
+**Python Backend:**
+- Python
+- FastAPI
+- REST APIs
+- WebSockets or Server-Sent Events
+- Pydantic
+- SQLAlchemy
+
+**Database:**
+- MySQL or PostgreSQL
+- Use the existing database wherever possible.
+
+**AI/ML:**
+- Pandas
+- NumPy
+- Scikit-learn
+- Facebook Prophet
+- XGBoost
+- Random Forest
+
+**Additional tools:**
+- JWT authentication
+- ReportLab for PDF reports
+- OpenPyXL for Excel processing
+- CSV processing
+- PDF extraction using pdfplumber or a suitable PDF library
+- OCR fallback for scanned PDFs where implemented.
+
+Use stable, compatible library versions.
+
+IMPORTANT: If the frontend hosting environment cannot execute Python/FastAPI, keep the Python backend as a separate service. Do not pretend Python forecasting models run inside Lovable Cloud.
+
+The frontend must communicate with the Python backend through a configurable API base URL.
+
+Document how to run and deploy both services separately.
+
+# 3. INDIAN CURRENCY SUPPORT (MANDATORY)
+
+Use Indian Rupees throughout the entire application.
+
+Requirements:
+- Currency symbol: ₹
+- Currency code: INR
+- Indian number formatting.
+- Use lakhs and crores.
+- Example: ₹1,25,000.00
+- Example: ₹12,50,000.00
+
+Apply currency formatting to:
+- Dashboard KPI cards.
+- Sales tables.
+- Product prices.
+- Revenue.
+- Profit and loss.
+- Inventory valuation.
+- Sales charts.
+- AI forecasting results.
+- Reports.
+- Invoices.
+- PDF exports.
+- Excel exports.
+- CSV exports.
+
+Create reusable currency formatting utilities.
+
+Use a consistent locale-based formatter such as `en-IN`.
+
+Do not display USD ($) anywhere unless the user explicitly selects another currency.
+
+All demo prices and transactions must use realistic Indian retail prices.
+
+# 4. PROFESSIONAL HOMEPAGE / LANDING PAGE
+
+Create a beautiful, modern SaaS landing page for RetailIQ.
+
+The landing page must be the first page visitors see before logging in.
+
+**Design:**
+- Premium business analytics website.
+- White/light background.
+- Navy blue and blue accents.
+- Modern typography.
+- Professional layout.
+- Responsive desktop, tablet, and mobile design.
+
+## A. Navigation Bar
+
+Include:
+- RetailIQ logo.
+- Home.
+- Features.
+- How It Works.
+- Pricing.
+- Contact.
+- Login.
+- Get Started button.
+
+Navigation links must work and scroll to the relevant sections.
+
+## B. Hero Section
+
+Heading:
+
+"Smarter Retail Decisions. Powered by AI."
+
+Description:
+
+"Track your sales, understand your business performance and predict future revenue using AI-powered analytics."
+
+Buttons:
+- Get Started Free.
+- Explore Dashboard.
+
+Show an attractive preview of the actual RetailIQ dashboard.
+
+Use real application screenshots or a live dashboard preview, not an unrelated static image.
+
+## C. Features Section
+
+Show:
+- Real-time sales tracking.
+- AI sales forecasting.
+- Sales report analyzer.
+- Product performance analytics.
+- Inventory management.
+- POS billing computer integration.
+- Business performance reports.
+- Profit and loss monitoring.
+
+## D. How It Works
+
+Step 1: Connect your billing system or upload sales reports.
+
+Step 2: RetailIQ analyzes your sales data.
+
+Step 3: AI models predict future sales.
+
+Step 4: Make better business decisions.
+
+## E. Pricing Section
+
+Create three configurable pricing plans:
+
+1. Free.
+2. Pro.
+3. Business.
+
+Use Indian Rupee pricing.
+
+Allow plan prices, limits, and features to be configured without changing application code.
+
+Do not connect fake payment processing. Clearly identify any payment integration that is not implemented.
+
+## F. Footer
+
+Include:
+- About.
+- Features.
+- Contact.
+- Privacy Policy.
+- Terms and Conditions.
+- Copyright information.
+
+# 5. MAIN DASHBOARD
+
+Create a professional business overview dashboard.
+
+## A. KPI Cards
+
+Display:
+
+1. Total Revenue.
+2. Total Profit.
+3. Total Loss.
+4. Net Profit.
+5. Total Expenses.
+6. Total Sales / Orders.
+7. Products Sold.
+8. Average Order Value.
+9. Profit Margin.
+10. Best-Selling Product.
+
+Each card should display:
+- Current value.
+- Comparison with the previous period.
+- Percentage increase or decrease.
+- Relevant icon.
+
+Use green for positive profit and red for losses.
+
+## B. Dashboard Charts
+
+Create interactive charts for:
+- Daily sales.
+- Weekly sales.
+- Monthly revenue.
+- Revenue vs expenses.
+- Profit vs loss.
+- Top-selling products.
+- Individual product sales.
+- Sales by product category.
+- Sales by payment method.
+- Sales by location, when location data exists.
+- Sales performance trends.
+
+All charts must use actual database records from the selected dataset and date range.
+
+## C. Dashboard Date Filters
+
+Provide these working filters:
+
+- Today.
+- Yesterday.
+- Last 7 Days.
+- Last 30 Days.
+- Last 90 Days.
+- This Month.
+- Previous Month.
+- This Year.
+- Custom Date Range.
+
+When the user changes a filter, update all related dashboard metrics, charts, product analytics, and tables.
+
+# 6. SALES MANAGEMENT
+
+Create a dedicated Sales Management page.
+
+Features:
+- Add new sales manually.
+- Edit sales records.
+- Delete sales records with confirmation.
+- View all transactions.
+- Search by product name.
+- Search by transaction ID.
+- Filter sales by date.
+- Filter by payment method.
+- View individual transaction details.
+- Import sales through CSV and Excel.
+
+Each transaction should contain:
+
+- Transaction ID.
+- Date and time.
+- Product name.
+- Product ID.
+- Category.
+- Quantity.
+- Selling price.
+- Cost price.
+- Discount.
+- Total revenue.
+- Total profit.
+- Payment method.
+
+Automatically calculate revenue and profit.
+
+Use these formulas:
+
+Revenue = (Quantity × Selling Price) − Discount
+
+Cost of Goods Sold = Quantity × Cost Price
+
+Gross Profit = Revenue − Cost of Goods Sold
+
+Net Profit = Gross Profit − Operating Expenses
+
+Handle discounts, returns, refunds, and cancelled transactions correctly.
+
+Do not count cancelled sales as completed revenue.
+
+Update all dependent analytics immediately after a transaction is added, edited, or deleted.
+
+# 7. AI-POWERED SALES FORECASTING
+
+This is one of the most important features.
+
+Build an AI forecasting engine using three machine learning models:
+
+1. Facebook Prophet.
+2. XGBoost.
+3. Random Forest.
+
+The system should:
+- Analyze historical sales data.
+- Identify sales trends.
+- Identify seasonal patterns.
+- Predict future sales.
+- Compare model performance.
+- Select the best-performing suitable model.
+- Display forecasting accuracy metrics.
+
+**Forecasting periods:**
+- Next 7 days.
+- Next 30 days.
+- Next 90 days.
+
+Display:
+- Predicted revenue.
+- Predicted number of orders, where sufficient data is available.
+- Expected profit.
+- Expected product demand.
+- Expected inventory requirements.
+- Expected sales trends.
+- Prediction confidence intervals where supported.
+
+Display actual sales and predicted sales together on interactive graphs.
+
+Use chronological train/test validation and metrics such as:
+- MAE.
+- RMSE.
+- MAPE, handling zero values correctly.
+
+Do not generate fake predictions when insufficient historical data is available.
+
+Clearly explain the minimum data requirements.
+
+Keep the existing working forecasting models intact.
+
+# 8. AI SALES REPORT ANALYZER
+
+Create a separate page called **AI Business Insights**.
+
+Allow users to upload sales reports in:
+- CSV.
+- Excel.
+- PDF.
+
+After uploading, the system should automatically:
+
+1. Read and validate the uploaded file.
+2. Identify its columns.
+3. Clean and process the data.
+4. Calculate important business metrics.
+5. Identify high-performing products.
+6. Identify low-performing products.
+7. Identify profitable and unprofitable categories.
+8. Analyze daily, weekly, and monthly sales.
+9. Detect unusual sales patterns.
+10. Calculate revenue and profit.
+11. Generate business recommendations.
+
+Support common column names and aliases such as:
+- Date / Transaction Date / Order Date.
+- Product / Product Name / Item.
+- Quantity / Qty / Units.
+- Price / Unit Price / Selling Price.
+- Revenue / Total / Sales Amount.
+- Cost / Purchase Price / Cost Price.
+
+For PDF files:
+- Extract selectable text and tables.
+- Support multi-page reports.
+- Add OCR fallback for scanned/image-based PDFs where implemented.
+- Show extracted data preview.
+- Display clear errors when required columns cannot be identified.
+- Never silently discard important rows or fabricate missing values.
+
+Generate an easy-to-understand written analysis.
+
+Example:
+
+"Your total sales increased by 18% compared with the previous month. Grocery is your highest-revenue category. Product A generated the highest revenue, while Product B experienced declining sales. Consider reviewing the pricing and marketing strategy for underperforming products."
+
+Generate recommendations based on actual uploaded data, not predefined generic statements.
+
+Include a downloadable AI-generated sales analysis report.
+
+# 9. LIVE SALES DASHBOARD
+
+Create a fully functional live sales monitoring system.
+
+The website must support:
+
+**Method 1: Manual Sales Entry**
+- Add transactions directly from the website.
+- Update dashboard KPIs immediately.
+
+**Method 2: CSV/Excel Upload**
+- Import existing sales records.
+- Automatically process and display them.
+
+**Method 3: Live POS / External API Integration**
+- Connect an external POS or retail management system.
+- Provide secure API settings.
+- Support incoming transactions through REST API endpoints and webhooks.
+- Update the database whenever new sales arrive.
+- Use WebSockets or Server-Sent Events to update the dashboard without refreshing the page.
+- Display the latest transactions.
+
+Add a live activity section showing:
+- Latest transaction.
+- Product sold.
+- Quantity sold.
+- Transaction amount.
+- Transaction time.
+
+Do not pretend to have a live connection if no external POS system is connected.
+
+Clearly display whether the connection is:
+- Connected.
+- Disconnected.
+- Syncing.
+- Error.
+- Demo Mode.
+
+# 10. POS INTEGRATION – CONNECT BILLING COMPUTER
+
+This is a mandatory feature.
+
+Create a dedicated **Connect Billing Computer** section under POS Integration.
+
+The objective is to connect a shop owner's existing billing computer or POS software directly to RetailIQ so every new sale automatically appears in the RetailIQ dashboard.
+
+## A. API Integration
+
+Allow users to:
+- Enter POS software API URL.
+- Configure API key and authentication.
+- Configure required headers.
+- Test the connection.
+- Fetch new sales transactions automatically.
+- Support secure API connections.
+- Support incoming webhooks.
+- Display connection status and last synchronization time.
+
+## B. Local Billing Computer Connector
+
+Create a separate lightweight Python application called:
+
+**RetailIQ POS Connector**
+
+It should run on the shop owner's Windows billing computer.
+
+Requirements:
+- Provide an installer or clear installation package.
+- Allow the user to configure the connector.
+- Connect compatible local billing software/database to RetailIQ.
+- Support MySQL.
+- Support PostgreSQL.
+- Support other compatible local databases through documented adapters.
+- Connect through a secure outbound HTTPS connection.
+- Read new sales records without modifying the original billing database.
+- Send new sales records to the RetailIQ backend.
+- Automatically synchronize new transactions.
+- Maintain a local sync queue when internet connectivity is unavailable.
+- Retry failed transactions when internet connectivity returns.
+- Prevent duplicate sales using unique transaction IDs.
+- Store connector configuration securely.
+- Provide connection status.
+- Display last sync time.
+- Display synced transactions.
+- Display failed transactions.
+- Provide useful logs and error messages.
+
+The connector must be read-only toward the original billing database.
+
+Do not modify or delete original billing records.
+
+## C. POS Compatibility
+
+Do not claim universal compatibility with every billing software.
+
+Support only POS systems with a documented API, webhook, database connection, or compatible export mechanism.
+
+Clearly explain the configuration required for each integration.
+
+Provide a sample POS connector and sample configuration.
+
+## D. Manual Integration
+
+For POS systems without API or database access:
+- Allow CSV imports.
+- Allow Excel imports.
+- Provide a mapping interface for sales columns.
+- Allow users to preview records before importing.
+
+# 11. LIVE SALES DASHBOARD DETAILS
+
+Create a dedicated live sales page.
+
+Display:
+
+1. Today's live revenue in ₹.
+2. Number of live transactions.
+3. Units sold.
+4. Average order value.
+5. Latest incoming sales.
+6. Top-selling products.
+7. Sales by payment method.
+8. Live sales chart.
+9. POS connection status.
+10. Last successful sync time.
+
+Update the dashboard automatically whenever a new genuine sale arrives.
+
+Clearly distinguish:
+- Real POS transactions.
+- Manually entered transactions.
+- Imported transactions.
+- Demo transactions.
+
+Never display fake live transactions as real sales.
+
+# 12. PRODUCT ANALYTICS
+
+Create a Product Analytics page.
+
+Display:
+- Total number of products.
+- Best-selling products.
+- Lowest-selling products.
+- Highest-revenue products.
+- Most profitable products.
+- Individual product sales quantity.
+- Individual product revenue.
+- Individual product profit.
+- Category-wise revenue.
+- Category-wise profit.
+- Product performance graphs.
+- Product sales trends.
+
+Allow users to:
+- Select individual products.
+- Filter by category.
+- Filter by date.
+- Compare products.
+- View daily, weekly, monthly and 90-day sales history.
+
+Use actual product data and transactions.
+
+# 13. INVENTORY MANAGEMENT
+
+Create an Inventory page.
+
+Features:
+- Add new products.
+- Update product details.
+- Track available stock.
+- Track product cost price.
+- Track selling price.
+- Automatically reduce stock when completed sales are recorded.
+- Display low-stock alerts.
+- Display out-of-stock products.
+- Track stock valuation.
+- View inventory movement history.
+
+Show stock-related information in a clear table.
+
+Do not allow demo inventory to affect real business inventory.
+
+# 14. REPORT GENERATION
+
+Create a Reports page.
+
+Allow users to generate reports for:
+- Daily sales.
+- Weekly sales.
+- Monthly sales.
+- Yearly sales.
+- Product performance.
+- Category performance.
+- Profit and loss.
+- Inventory.
+- AI sales forecasting.
+- Complete business analysis.
+
+Export reports in:
+- PDF.
+- Excel.
+- CSV.
+
+Reports should contain:
+- Actual data.
+- Summary metrics.
+- Graphs.
+- Product details.
+- Revenue.
+- Profit and loss.
+- AI-generated insights where applicable.
+
+Apply Indian Rupee formatting to all reports and exports.
+
+# 15. AUTHENTICATION AND USER MANAGEMENT
+
+Preserve the existing authentication system.
+
+Support:
+- User registration.
+- Login.
+- Logout.
+- Forgot password.
+- Secure password hashing.
+- JWT-based authentication.
+- Protected dashboard routes.
+
+Each business account must have its own separate sales records and reports.
+
+Users must never be able to access another business's data.
+
+Apply role-based access where appropriate.
+
+# 16. DATABASE STRUCTURE
+
+Preserve existing tables and relationships.
+
+Reuse or safely extend the following database entities:
+
+1. Users.
+2. Businesses.
+3. Products.
+4. Categories.
+5. Sales.
+6. Sale_Items.
+7. Inventory.
+8. Payments.
+9. POS_Connections.
+10. Forecasts.
+11. Reports.
+
+Add new tables only when necessary, for example:
+- POS sync logs.
+- Connector devices.
+- Webhook events.
+- Sync queue records.
+- Operating expenses.
+- Demo dataset metadata.
+
+Requirements:
+- Proper foreign keys.
+- Appropriate indexes.
+- Database migrations.
+- Transaction safety.
+- Business-level data isolation.
+- Duplicate transaction protection.
+
+Add a data-source identifier or equivalent mechanism to distinguish demo, manual, imported, and POS sales.
+
+Do not unnecessarily duplicate existing tables.
+
+# 17. DASHBOARD NAVIGATION
+
+Create or preserve these sidebar sections:
+
+- Overview.
+- Sales Management.
+- Live Sales.
+- AI Sales Analyzer.
+- Sales Forecasting.
+- Product Analytics.
+- Inventory Management.
+- Reports.
+- POS Integration.
+- Settings.
+
+Under POS Integration, include:
+- Connect Billing Computer.
+- API Integration.
+- POS Connections.
+- Sync History.
+- Manual Import.
+
+Each page must have its own working functionality.
+
+# 18. REALISTIC DEMO DATA & DYNAMIC BUSINESS ANALYTICS
+
+IMPORTANT: Populate RetailIQ with realistic predefined synthetic retail business data.
+
+The website should look like a complete, operational Indian retail analytics platform immediately after first launch, even before a user connects a real billing computer.
+
+All demo data must be stored in the database and used for real calculations.
+
+Do not use fixed hardcoded numbers inside dashboard components.
+
+## A. Generate Realistic Demo Business Data
+
+Generate realistic synthetic retail transactions covering at least the previous 90 calendar days, including today.
+
+Create enough records to make charts, tables, analytics, and forecasts meaningful.
+
+Include realistic Indian retail products such as:
+
+- Rice.
+- Wheat flour.
+- Cooking oil.
+- Milk.
+- Sugar.
+- Biscuits.
+- Soap.
+- Shampoo.
+- Detergent.
+- Tea.
+- Coffee.
+- Snacks.
+- Beverages.
+- Household products.
+- Personal care products.
+
+Generate:
+- Product names.
+- Product categories.
+- Selling prices.
+- Purchase costs.
+- Transaction dates.
+- Quantities.
+- Discounts.
+- Revenue.
+- Gross profit.
+- Operating expenses.
+- Net profit and loss.
+- Payment methods.
+- Inventory quantities.
+
+Use realistic Indian Rupee values.
+
+Include variations in sales:
+- Different transaction sizes.
+- Different product quantities.
+- Different weekday and weekend sales.
+- High-sales days.
+- Low-sales days.
+- Different payment methods.
+- Different discounts.
+- Different profit margins.
+
+## B. PREDEFINED DEMO DATE FILTERS (MANDATORY)
+
+Create predefined demo data for every one of these date ranges:
+
+1. Today.
+2. Yesterday.
+3. Last 7 Days.
+4. Last 30 Days.
+5. Last 90 Days.
+
+All five filters must show meaningful, non-empty demo data immediately after the first launch.
+
+**Today:**
+Show realistic demo transactions for the current local business date.
+
+**Yesterday:**
+Show realistic demo transactions for the previous local business date.
+
+**Last 7 Days:**
+Show transactions covering exactly seven calendar dates, including today.
+
+**Last 30 Days:**
+Show transactions covering exactly 30 calendar dates, including today.
+
+**Last 90 Days:**
+Show transactions covering exactly 90 calendar dates, including today.
+
+IMPORTANT DATE RULES:
+- Use the actual current system date dynamically.
+- Do not hardcode dates from the development period.
+- Use the configured shop timezone for business date calculations.
+- Make sure today and yesterday contain transactions.
+- Generate data for all dates in the previous 90 calendar days.
+- Avoid duplicate transactions when generating or resetting demo data.
+
+The predefined data must be available in the database, not generated only in the frontend.
+
+## C. Each Date Filter Must Update Everything
+
+Whenever the user selects a date range, automatically recalculate:
+
+- Total revenue.
+- Total profit.
+- Total loss.
+- Net profit.
+- Total expenses.
+- Number of transactions.
+- Units sold.
+- Average order value.
+- Profit margin.
+- Product-wise sales.
+- Best-selling products.
+- Category-wise sales.
+- Revenue charts.
+- Profit and loss charts.
+- Payment method analytics.
+- Sales tables.
+- Reports.
+- AI forecasting input data.
+
+Every chart and KPI must use the same selected date range.
+
+## D. Individual Product Demo Analytics
+
+For each product, display:
+- Product name.
+- Product category.
+- Units sold.
+- Total revenue.
+- Purchase cost.
+- Selling price.
+- Gross profit.
+- Net profit contribution where available.
+- Profit margin.
+- Remaining stock.
+- Sales performance.
+
+Allow users to select any product and see its daily, weekly, monthly, and 90-day sales history.
+
+## E. Profit and Loss Analytics
+
+Calculate business performance using actual transaction and cost data.
+
+Use these formulas:
+
+Revenue = (Selling Price × Quantity) − Discounts
+
+Cost of Goods Sold = Purchase Cost × Quantity
+
+Gross Profit = Revenue − Cost of Goods Sold
+
+Net Profit = Gross Profit − Operating Expenses
+
+Loss = The amount by which relevant costs and expenses exceed revenue for the selected reporting period.
+
+Display:
+- Daily profit and loss.
+- Weekly profit and loss.
+- Monthly profit and loss.
+- Product-wise profit and loss.
+- Category-wise profit and loss.
+- Revenue versus expenses chart.
+- Profit margin chart.
+
+Do not treat total revenue as profit.
+
+Avoid double-counting losses, returns, refunds, and operating expenses.
+
+## F. Dynamic Demo Data Updates
+
+All dashboard values, charts, product analytics, profit/loss reports, and forecasts must update whenever the user:
+
+- Adds a new sale.
+- Edits an existing sale.
+- Deletes a sale.
+- Adds a product.
+- Edits a product.
+- Changes product purchase cost.
+- Changes selling price.
+- Updates inventory.
+- Adds operating expenses.
+- Uploads CSV data.
+- Uploads Excel data.
+- Uploads supported PDF sales data.
+- Connects a real POS billing system.
+
+Recalculate all dependent metrics from the updated database records.
+
+Example:
+
+If a user adds 10 units of a product at ₹100 each, with a purchase cost of ₹70 per unit and no discount:
+
+- Revenue = ₹1,000.
+- Cost of Goods Sold = ₹700.
+- Gross Profit = ₹300.
+
+The dashboard and product analytics must immediately reflect the new sale.
+
+If a sale is edited or deleted, recalculate the affected figures correctly.
+
+## G. Date Filter Accuracy Example
+
+If the user adds a ₹5,000 sale dated today:
+
+- Today's revenue increases by ₹5,000.
+- Last 7 Days revenue increases by ₹5,000.
+- Last 30 Days revenue increases by ₹5,000.
+- Last 90 Days revenue increases by ₹5,000.
+- Yesterday's revenue remains unchanged.
+
+The same logic must apply to profit, units sold, transactions, and product analytics.
+
+## H. DEMO MODE AND REAL BUSINESS MODE
+
+Create two clearly separated modes.
+
+**1. DEMO MODE**
+
+- Uses predefined synthetic sales data.
+- Displays a visible DEMO DATA label.
+- Provides all five predefined date filters.
+- Allows users to add, edit, and delete demo transactions.
+- Demonstrates all analytics and dashboard functionality.
+- Provides a Reset Demo Data option.
+
+**2. REAL BUSINESS MODE**
+
+- Uses genuine user-uploaded sales records.
+- Uses manually entered real sales.
+- Uses connected POS transactions.
+- Never mixes synthetic demo transactions with real transactions.
+- Displays only genuine business records.
+- Shows an empty-state message when no real sales data is available.
+
+Resetting demo data must never delete real business records.
+
+Never display synthetic demo transactions as genuine live POS sales.
+
+# 19. AI SALES FORECASTING USING DEMO DATA
+
+Allow users to explore the forecasting functionality using the predefined demo dataset.
+
+Display:
+- Expected future revenue.
+- Expected product demand.
+- Predicted profit.
+- Expected inventory requirements.
+- Sales trends.
+- Forecast confidence or uncertainty ranges where supported.
+
+Use the selected dataset and appropriate historical time range.
+
+Keep Prophet, XGBoost, and Random Forest functionality intact.
+
+When real business data is available, allow the user to forecast using real data instead of demo data.
+
+Clearly identify whether a forecast uses DEMO DATA or REAL BUSINESS DATA.
+
+Do not present synthetic predictions as actual business results.
+
+# 20. SECURITY REQUIREMENTS
+
+- Never store POS passwords in plain text.
+- Encrypt sensitive credentials where appropriate.
+- Use HTTPS.
+- Apply authentication and authorization.
+- Keep each shop's sales data isolated.
+- Use secure API keys or tokens for POS connectors.
+- Support token rotation and revocation.
+- Validate all incoming transactions.
+- Apply rate limiting to sensitive endpoints.
+- Protect webhook endpoints.
+- Prevent duplicate transaction processing.
+- Read billing data only.
+- Never modify or delete original billing transactions.
+- Maintain connection logs and error handling.
+
+Do not expose secrets in frontend code or browser storage.
+
+# 21. PROJECT ARCHITECTURE
+
+Organize the project professionally.
+
+retail-iq/
+
+- frontend/
+  - src/
+    - components/
+    - pages/
+    - layouts/
+    - services/
+    - hooks/
+    - charts/
+    - context/
+    - types/
+    - utils/
+
+- backend/
+  - app/
+    - api/
+    - models/
+    - schemas/
+    - services/
+    - database/
+    - ml/
+    - forecasting/
+    - reports/
+    - integrations/
+    - utils/
+  - tests/
+  - requirements.txt
+  - main.py
+
+- pos-connector/
+  - connector/
+  - adapters/
+  - database/
+  - sync/
+  - config/
+  - logs/
+  - requirements.txt
+  - main.py
+  - README.md
+  - installer documentation.
+
+- dataset/
+  - demo/
+  - sample_sales.csv
+
+- docs/
+  - API documentation.
+  - POS integration guide.
+  - Billing computer connector guide.
+  - Installation guide.
+  - Deployment guide.
+
+- README.md
+- .env.example
+
+Keep the frontend, Python backend, and POS connector separate.
+
+# 22. PYTHON BACKEND API REQUIREMENTS
+
+Keep the separate Python FastAPI backend.
+
+Implement or preserve APIs for:
+
+**Sales:**
+- Create sale.
+- Update sale.
+- Delete sale.
+- List sales.
+- Filter sales by date.
+- Import sales.
+
+**Analytics:**
+- Dashboard KPIs.
+- Product analytics.
+- Profit and loss.
+- Category analytics.
+- Date-range analytics.
+
+**Forecasting:**
+- Train models.
+- Compare models.
+- Generate forecasts.
+- Retrieve forecast results.
+
+**POS Integration:**
+- Create POS connection.
+- Test POS connection.
+- Receive webhook transactions.
+- Authenticate local connector.
+- Synchronize sales.
+- Retrieve sync history.
+- Retrieve connection status.
+- Revoke connector credentials.
+
+**Demo Data:**
+- Initialize demo dataset.
+- Retrieve demo data.
+- Reset demo data.
+- Keep demo and real data separate.
+
+Use WebSockets or Server-Sent Events for live dashboard updates.
+
+Document API endpoints and request/response formats.
+
+# 23. FUNCTIONAL REQUIREMENTS
+
+These requirements are compulsory:
+
+- Every button must work.
+- Every form must validate user input.
+- Every chart must use actual database data.
+- Dashboard metrics must update after new sales.
+- All five demo date filters must work.
+- Predefined demo data must be available immediately.
+- Uploaded datasets must be processed correctly.
+- AI forecasting must use the actual selected dataset.
+- Reports must be downloadable.
+- POS integration must support actual API data.
+- Billing computer connector must be documented and functional.
+- Demo and real data must remain separate.
+- INR formatting must be applied everywhere.
+- Handle invalid files and missing data.
+- Handle database connection errors.
+- Include proper loading and empty states.
+- Include meaningful error messages.
+- Never use hardcoded dashboard values as real business data.
+- Never show fake live transactions as genuine POS transactions.
+
+# 24. DEVELOPMENT INSTRUCTIONS
+
+Build and upgrade the project systematically.
+
+**Phase 1: Existing Project Inspection**
+- Inspect the current codebase.
+- Identify existing features, APIs, database tables, and ML models.
+- Make a list of working features that must be preserved.
+
+**Phase 2: Database and Backend**
+- Upgrade existing database and backend safely.
+- Implement necessary APIs.
+- Add dynamic analytics calculations.
+- Preserve authentication.
+
+**Phase 3: Frontend and Homepage**
+- Create the professional landing page.
+- Implement INR formatting.
+- Upgrade the dashboard and navigation.
+
+**Phase 4: Sales Management and Analyzer**
+- Implement dynamic sales management.
+- Preserve CSV, Excel, and PDF analysis.
+- Test imports and calculations.
+
+**Phase 5: Demo Data**
+- Generate realistic 90-day synthetic retail data.
+- Populate Today, Yesterday, Last 7 Days, Last 30 Days, and Last 90 Days.
+- Test every date filter.
+- Test add, edit, and delete operations.
+- Test profit and loss calculations.
+
+**Phase 6: AI Forecasting**
+- Preserve and test Prophet, XGBoost, and Random Forest.
+- Ensure models use the selected dataset.
+
+**Phase 7: POS Integration**
+- Implement API and webhook integration.
+- Build the separate Windows RetailIQ POS Connector.
+- Implement secure synchronization, retry queue, and duplicate prevention.
+- Test with a sample POS database.
+
+**Phase 8: Live Dashboard**
+- Implement live updates.
+- Test actual incoming transactions.
+- Verify connection status and sync logs.
+
+**Phase 9: Reports and Exports**
+- Test PDF, Excel, and CSV reports.
+- Verify INR formatting.
+
+**Phase 10: Testing and Documentation**
+- Test all existing and new features.
+- Fix errors.
+- Prepare installation and deployment documentation.
+
+After completing each phase:
+- Explain what was developed.
+- Show the files created or modified.
+- Explain how to run it.
+- Test the implemented functionality.
+- Fix errors before moving forward.
+
+Do not skip phases.
+
+Do not provide only sample code or incomplete placeholder components.
+
+Create actual files and implement the complete application.
+
+# 25. FINAL EXPECTED RESULT
+
+The final RetailIQ application should allow a shop owner to:
+
+1. Visit a professional public homepage.
+2. Register and log in.
+3. Explore predefined demo business data immediately.
+4. Select Today, Yesterday, Last 7 Days, Last 30 Days, or Last 90 Days.
+5. View realistic revenue, profit, loss, expenses, and sales.
+6. Monitor individual product sales and category performance.
+7. Add, edit, and delete transactions.
+8. Upload sales reports.
+9. Analyze business performance using AI.
+10. Forecast future sales using machine learning.
+11. Connect an existing POS system.
+12. Connect a compatible shop billing computer.
+13. Monitor live sales.
+14. Manage inventory.
+15. Download professional reports in PDF, Excel, and CSV.
+
+**FINAL GOAL:**
+
+Build a complete, working, professional Indian retail analytics SaaS platform with dynamic business calculations, realistic predefined demo data, AI-powered forecasting, and real billing computer integration.
+
+This must be a functional application, not just a dashboard UI prototype.

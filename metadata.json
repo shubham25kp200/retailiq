@@ -1,0 +1,6 @@
+{
+  "name": "RetailIQ",
+  "description": "AI Retail Sales Analytics, Forecasting & Bulk Purchase Planner for Indian Retail Businesses",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
